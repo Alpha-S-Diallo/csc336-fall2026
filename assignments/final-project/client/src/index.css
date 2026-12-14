@@ -1,0 +1,117 @@
+body {
+  background: black;
+  color: white;
+  font-family: system-ui, sans-serif;
+  max-width: 560px;
+  margin: 48px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+#root > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#root > div > * {
+  width: 100%;
+}
+
+#logWorkoutDiv,
+#viewPrevWorkout,
+#groupByMuslce,
+#searchWorkout {
+  flex: 1;
+}
+
+#viewPrevWorkout h1,
+#groupByMuslce h1,
+#searchWorkout h1 {
+  display: none;
+}
+
+form {
+  background: #111;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+
+button {
+  background: #c6ff00;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  width: 100%;
+  height: 100%;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a3d100;
+}
+
+button:active {
+  background: white;
+}
+
+input,
+select {
+  background: black;
+  color: white;
+  border: 1px solid #333;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+p {
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 14px 0;
+  border-bottom: 1px solid #262626;
+}
+
+p span {
+  color: #888;
+  margin-left: auto;
+}
+
+.totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.card {
+  background: #111;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.card p {
+  border: none;
+  padding: 0;
+}
+
+.card .best {
+  color: #c6ff00;
+  font-size: 28px;
+  font-weight: 700;
+}
