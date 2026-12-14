@@ -17,3 +17,8 @@ You can also:
 - **Aggregation:** the muscle group page groups workouts by exercise, adds up the total weight lifted (sets x reps x weight), and finds the heaviest weight.
 - **Search:** the search page uses `$regex`, so typing part of a name, like "bench", finds the matching workouts.
 
+Files:
+
+- `server/server.js` (the `/getMuscleByGroup` and `/Search` routes)
+- `client/src/GroupbyMuslce.jsx`
+- `client/src/SearchWorkout.jsx`
